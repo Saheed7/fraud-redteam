@@ -2,7 +2,7 @@
 
 **Red-teaming a transaction fraud model against AI agents that learn its blind spots.**
 
-Companion code for the Medium article *"Your Fraud Model Has a New Adversary: AI Agents That Learn Its Blind Spots"* ([ADD ARTICLE LINK]).
+Companion code for the Medium article *"Your Fraud Model Has a New Adversary: AI Agents That Learn Its Blind Spots"* ([https://medium.com/@kayodesaheed/your-fraud-model-has-a-new-adversary-ai-agents-that-learn-its-blind-spots-7f7af191f0c3]).
 
 An XGBoost fraud model can score well on a held-out set (PR-AUC 0.90) and still be trivially evadable. This repo:
 
@@ -62,7 +62,7 @@ fraud-redteam/
 Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/<your-Saheed7>/fraud-redteam.git
+git clone https://github.com/<Saheed7>/fraud-redteam.git
 cd fraud-redteam
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
