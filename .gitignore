@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+# MLflow local tracking
+mlruns/
+mlartifacts/
+mlflow.db
+# quick CI runs write here; full results are committed in results/
+results_ci/

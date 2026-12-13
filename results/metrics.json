@@ -1,0 +1,30 @@
+{
+  "baseline": {
+    "pr_auc": 0.899502908910975,
+    "recall_at_alert_rate": 0.8333333333333334,
+    "evasion_rate_b10": 1.0,
+    "evasion_rate_b50": 1.0,
+    "n_adversarial_examples": 0
+  },
+  "baseline_adv": {
+    "pr_auc": 0.8779920716585534,
+    "recall_at_alert_rate": 0.8010204081632653,
+    "evasion_rate_b10": 0.585,
+    "evasion_rate_b50": 0.77,
+    "n_adversarial_examples": 1322
+  },
+  "call_signal": {
+    "pr_auc": 0.9222142345031674,
+    "recall_at_alert_rate": 0.8469387755102041,
+    "evasion_rate_b10": 0.995,
+    "evasion_rate_b50": 1.0,
+    "n_adversarial_examples": 0
+  },
+  "call_signal_adv": {
+    "pr_auc": 0.9035596514378308,
+    "recall_at_alert_rate": 0.8384353741496599,
+    "evasion_rate_b10": 0.55,
+    "evasion_rate_b50": 0.695,
+    "n_adversarial_examples": 1359
+  }
+}
